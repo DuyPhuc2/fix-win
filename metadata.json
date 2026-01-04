@@ -1,0 +1,5 @@
+{
+  "name": "WinAssist: Windows Activation Helper",
+  "description": "A smart assistant to help you activate Windows 10 Pro using your own product key, providing guided steps and troubleshooting via Gemini AI.",
+  "requestFramePermissions": []
+}
